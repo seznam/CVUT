@@ -98,11 +98,11 @@ Structured Query Language
 
 ---
 
-# Úkol: kuchařka
+# Úkol: kuchařka a e-shop
 
-1. Vytvořte v Excelu tabulky pro recepty a suroviny
+1. Vytvořte v Excelu tabulky pro **recepty** a **suroviny**
 
-2. Vytvořte v Excelu tabulky produkty e-shopu a jejich kategorie
+2. Vytvořte v Excelu tabulky **produkty** e-shopu a jejich **kategorie**
     - Knihy, PC komponenty, CPU, GPU (integrované/externí)
 
 ---
